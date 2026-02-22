@@ -1,8 +1,8 @@
 ---
 name: wordpress-publisher
 description: Publish content directly to WordPress sites via REST API with full Gutenberg block support. Create and publish posts/pages, auto-load and select categories from website, generate SEO-optimized tags, preview articles before publishing, and generate Gutenberg blocks for tables, images, lists, and rich formatting. Use when user wants to publish to WordPress, post to blog, create WordPress article, update WordPress post, or convert markdown to Gutenberg blocks.
-author: xCloud
-version: 1.0.0
+author: M Asif Rahman
+version: 1.0.1
 ---
 
 # WordPress Publisher
