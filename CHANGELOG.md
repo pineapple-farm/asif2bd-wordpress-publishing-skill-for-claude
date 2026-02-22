@@ -16,6 +16,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.1] - 2026-02-22
+
+### Fixed
+- **Skill installation**: Moved `SKILL.md` to `skills/wordpress-publisher/SKILL.md` to comply with Claude Code plugin directory structure requirements
+- **plugin.json `skills` field**: Changed from incorrect file path `["SKILL.md"]` to proper directory path `"./skills/"` so the plugin system can discover the skill correctly
+- **Author name**: Corrected from placeholder `"Suspended suspended"` to `"M Asif Rahman"` in `plugin.json` and `marketplace.json`
+- **License metadata**: Aligned `plugin.json` and `marketplace.json` license field from `"MIT"` to `"GPL-3.0-or-later"` to match the actual `LICENSE` file
+- **CHANGELOG links**: Fixed placeholder `yourusername/wordpress-publisher-skill` links to point to the correct repository
+
+---
+
 ## [1.0.0] - 2026-01-20
 
 ### Added
@@ -136,7 +147,7 @@ The maintainers will move entries to the appropriate version section during rele
 
 ## Links
 
-- [GitHub Repository](https://github.com/yourusername/wordpress-publisher-skill)
-- [Issue Tracker](https://github.com/yourusername/wordpress-publisher-skill/issues)
+- [GitHub Repository](https://github.com/Asif2BD/WordPress-Publishing-Skill-For-Claude)
+- [Issue Tracker](https://github.com/Asif2BD/WordPress-Publishing-Skill-For-Claude/issues)
 - [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
 - [Gutenberg Block Reference](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/)
